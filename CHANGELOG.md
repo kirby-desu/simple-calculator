@@ -1,16 +1,12 @@
 # Changelog
 
-## [1.2.0] - 2026.12.01(Final Release)
+## **[v1.3.0]** - 2026.12.08
 
-### Added
+### What's New?
 
-   1. Added `parser.rs` module
-   2. Added .toml parser
-
-### Fixed
-
-   1. Fixed some panics
-
-### Changed
-
-   1. Were changed a piece of `println!` functions, code is more prettier now!
+1. `parser.rs` was deleted, Reason: Recreating bike(Useless)
+2. Support Update
+3. `toml` dependencity was deleted
+4. Bugfix, Formatting Fix
+5. `README.md` Update
+6. Documentation Announcement!

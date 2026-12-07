@@ -1,29 +1,13 @@
-/* Formating:
-    First - your own modules
-    Second - built-in dependecities
-    Third - Dependencities which connect in `Cargo.toml`
-*/
-
 #[path = "core/modules/math.rs"] 
-mod math; // My Own Modules
-#[path = "core/modules/parser.rs"] 
-mod parser;
+mod math;
 
-use std::env; //
-use std::io; // Built-in Dependencities
-use std::io::Write; //
+use std::{io::Write, io, env};
 
-use owo_colors::OwoColorize; // Connected in Cargo.toml
+use owo_colors::OwoColorize;
 
 fn main()
 {
-    // Variables //
-    let app_version = parser::parse_toml("Cargo.toml",
-                                "package",
-                                "version");
-
     let arguments: Vec<String> = env::args().collect();
-    let arguments_length: usize = arguments.len();
 
     enum Actions
     {
@@ -36,7 +20,7 @@ fn main()
     // End //
 
     // Arguments check //
-    if arguments_length <= 1 || arguments_length > 3 
+    if arguments.len() <= 1 || arguments.len() > 3 
     {
         println!("{0}: \n- {1}\n- {2}\n- {3}\n", 
             "Usage".white().bold(),
@@ -59,7 +43,7 @@ fn main()
                     "Pow - Exponentiation"); 
                 return; 
             },
-            "-version" | "-v" => { println!("{0}", app_version.bright_white().bold()); return; },
+            "-version" | "-v" => { println!("{0}", env!("CARGO_PKG_VERSION").bright_white().bold()); return; },
             "-fac" => 
             {
                 let number = match arguments[2].parse()
@@ -132,14 +116,13 @@ fn main()
     let mut buff = String::new();
 
     print!("{0}", ">> ".white());
-    io::stdout().flush()
-        .expect("Couldn't flush!");
-    io::stdin()
-        .read_line(&mut buff)
-        .expect("Couldn't read a line!");
-    /* END */
-    let action_trimmed = buff.trim().to_lowercase();
+    io::stdout().flush().expect("Couldn't flush!");
+    io::stdin().read_line(&mut buff).expect("Couldn't read a line!");
 
+    /* END */
+
+
+    let action_trimmed = buff.trim().to_lowercase();
     let action_choice = match action_trimmed.as_str()
     {
         "add" => Actions::Addition,

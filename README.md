@@ -1,22 +1,18 @@
 # 💫 Simple Calculator on Rust 🦀
 
 [![Apache 2.0 License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=flat)](https://choosealicense.com/licenses/apache-2.0/)
-![Commits](https://img.shields.io/github/last-commit/Ainodesu/Simple-Calculator/main)
-![Issues](https://img.shields.io/github/issues/Ainodesu/Simple-Calculator)
-![Repo size](https://img.shields.io/github/repo-size/Ainodesu/Simple-Calculator)
+![Commits](https://img.shields.io/github/last-commit/kirby-desu/simple-calculator/main)
+![Issues](https://img.shields.io/github/issues/kirby-desu/simple-calculator)
+![Repo size](https://img.shields.io/github/repo-size/kirby-desu/simple-calculator)
 
-## Requirements 💻
+## About
 
-- First, you need to install `Rust` on your computer, install `Rust` on [Official Site](https://rust-lang.org/learn/get-started/).
-- That's all 😙
+- Simple-Calculator - is terminal-based programm, that used for simple computations.
 
-## Instructions 📃
+## Requirements
 
-  1. Open your Terminal
-  2. Run `cargo run [number_one] [number_two]` OR `cargo run -- -flag [number_one]` OR `cargo run -- -flag`
-  3. Enjoy!
+1. [**Rust**](https://rust-lang.org/), Supported Versions: 1.100.1, 1.99.1
+2. Supported Platforms: Windows x86_64(Release)
+3. Toolchain: MSVC
 
-## ‼️ Disclaimer ‼️
-
-**Use this software at your own risk! The developer is not responsible for any damage caused by this software.**
-  
+- **DISCLAIMER**: Developer and Company doesn't guarantee that this program will work perfectly on your PC; We recommend installing the source code and building the program specifically for your machine.

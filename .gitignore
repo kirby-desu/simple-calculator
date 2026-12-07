@@ -1,12 +1,7 @@
 # Build Trash
 /target
 /debug
-
-/Builds
-/Build
 /build
-
-/bin
 
 # Archive
 *.zip
@@ -19,3 +14,7 @@
 /.venv
 /.vs
 /.idea
+
+# Scripts
+*.bat
+*.sh
