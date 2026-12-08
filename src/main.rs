@@ -5,8 +5,10 @@ use std::{io::Write, io, env};
 
 use owo_colors::OwoColorize;
 
+
 fn main()
 {
+    program_start();
     let arguments: Vec<String> = env::args().collect();
 
     enum Actions
@@ -155,4 +157,10 @@ fn main()
     println!("{0}{1}",
         "Result is: ".white().bold(),
         result.green().bold());
+}
+
+fn program_start()
+{
+    println!("\n\u{00A9} {0}\n","Copyright 2026 AFLX. All rights reserved.".white().bold());
+    println!("Choose an action(Add, Sub, Div, Mul, Pow)\n");
 }

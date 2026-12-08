@@ -1,8 +1,8 @@
 [package]
 name = "simple-calculator"
-version = "1.3.0"
+version = "1.3.1"
 edition = "2024"
-authors = ["KirbyDev", "WoW32 Entertainment"]
+authors = ["AFLX Technologies", "AFLX"]
 license = "Apache 2.0"
 
 [profile.dev]
