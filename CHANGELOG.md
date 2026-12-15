@@ -1,7 +1,7 @@
 # Changelog
 
-## **[v1.3.1]** - 2026.12.08
+## **[v1.3.2]** - 2026.12.16
 
 ### What's New?
 
-1. Support Update
+1. Support Patch
